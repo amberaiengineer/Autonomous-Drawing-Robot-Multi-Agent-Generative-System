@@ -2,6 +2,8 @@
 
 This project includes a rendered demo sketchbook video:
 
+![Demo summary](assets/summary.gif)
+
 [Watch demo video (MP4)](assets/sketchbook.mp4)
 
 Direct link: [assets/sketchbook.mp4](assets/sketchbook.mp4)
