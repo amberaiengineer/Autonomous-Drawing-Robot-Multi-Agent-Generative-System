@@ -1,0 +1,7 @@
+runtime:
+  max_rounds: 3
+  ray_local_mode: true
+
+workflow:
+  name: sketch_loop
+  start_node: perception

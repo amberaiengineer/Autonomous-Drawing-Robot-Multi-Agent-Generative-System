@@ -1,0 +1,4 @@
+reflection:
+  enabled: true
+  max_notes: 10
+  strategy: lightweight

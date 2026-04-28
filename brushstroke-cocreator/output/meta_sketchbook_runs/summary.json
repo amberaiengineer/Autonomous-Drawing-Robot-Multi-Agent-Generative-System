@@ -1,0 +1,72 @@
+{
+  "reference_image": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/input/Leban/float.png",
+  "criterion": "max final_similarity, tie-break avg_similarity",
+  "best_run": {
+    "run": 6,
+    "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_6",
+    "final_similarity": 0.7744069695472717,
+    "avg_similarity": 0.7590007007122039
+  },
+  "all_runs": [
+    {
+      "run": 1,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_1",
+      "final_similarity": 0.7562606334686279,
+      "avg_similarity": 0.7533925414085388
+    },
+    {
+      "run": 2,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_2",
+      "final_similarity": 0.7699981927871704,
+      "avg_similarity": 0.7685685336589814
+    },
+    {
+      "run": 3,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_3",
+      "final_similarity": 0.7732102870941162,
+      "avg_similarity": 0.770129919052124
+    },
+    {
+      "run": 4,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_4",
+      "final_similarity": 0.7711895704269409,
+      "avg_similarity": 0.7693627655506134
+    },
+    {
+      "run": 5,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_5",
+      "final_similarity": 0.7635409235954285,
+      "avg_similarity": 0.7590075135231018
+    },
+    {
+      "run": 6,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_6",
+      "final_similarity": 0.7744069695472717,
+      "avg_similarity": 0.7590007007122039
+    },
+    {
+      "run": 7,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7",
+      "final_similarity": 0.7313891053199768,
+      "avg_similarity": 0.739245069026947
+    },
+    {
+      "run": 8,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_8",
+      "final_similarity": 0.762215256690979,
+      "avg_similarity": 0.7576209127902984
+    },
+    {
+      "run": 9,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_9",
+      "final_similarity": 0.7736269235610962,
+      "avg_similarity": 0.7592950642108918
+    },
+    {
+      "run": 10,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_10",
+      "final_similarity": 0.7597168684005737,
+      "avg_similarity": 0.7648891329765319
+    }
+  ]
+}

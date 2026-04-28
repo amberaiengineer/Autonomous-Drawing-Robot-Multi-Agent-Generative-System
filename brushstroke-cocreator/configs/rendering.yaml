@@ -1,0 +1,4 @@
+rendering:
+  backend: mock
+  canvas_width: 1024
+  canvas_height: 1024

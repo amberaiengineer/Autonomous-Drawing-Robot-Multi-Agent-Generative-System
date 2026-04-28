@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  cocreator:
+    build: .
+    container_name: brushstroke-cocreator
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    command: ["python", "apps/cli.py", "run"]

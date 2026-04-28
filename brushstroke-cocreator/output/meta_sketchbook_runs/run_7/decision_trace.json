@@ -1,0 +1,303 @@
+{
+  "reference_image": "input/Leban/float.png",
+  "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7",
+  "start_tool": "dab",
+  "tool_sequence": [
+    "dab",
+    "float",
+    "press",
+    "float",
+    "wring",
+    "press",
+    "dab",
+    "dab",
+    "dab",
+    "dab"
+  ],
+  "decisions": [
+    {
+      "step": 1,
+      "seed": 3583128491,
+      "remaining_steps": 10,
+      "history_before": [],
+      "correction_signal": "neutral",
+      "preferred_tool": null,
+      "scores": {},
+      "probabilities": {},
+      "best_tool": "dab",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_1.png"
+    },
+    {
+      "step": 2,
+      "seed": 1757595615,
+      "remaining_steps": 9,
+      "history_before": [
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7728079326462746,
+        "float": 0.7797679502081871,
+        "press": 0.7931723210215568,
+        "wring": 0.7660235757541657
+      },
+      "probabilities": {
+        "dab": 0.24783471770057033,
+        "float": 0.2507263467458733,
+        "press": 0.2563907660079766,
+        "wring": 0.24504816954557965
+      },
+      "best_tool": "press",
+      "selected_tool": "float",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_2.png"
+    },
+    {
+      "step": 3,
+      "seed": 3543744449,
+      "remaining_steps": 8,
+      "history_before": [
+        "dab",
+        "float"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7529179188919068,
+        "float": 0.7410808658611774,
+        "press": 0.763228896409273,
+        "wring": 0.7375525752615928
+      },
+      "probabilities": {
+        "dab": 0.25172972275882904,
+        "float": 0.24681216000153816,
+        "press": 0.2560930732364959,
+        "wring": 0.245365044003137
+      },
+      "best_tool": "press",
+      "selected_tool": "press",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_3.png"
+    },
+    {
+      "step": 4,
+      "seed": 2144989990,
+      "remaining_steps": 7,
+      "history_before": [
+        "dab",
+        "float",
+        "press"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7517875823688507,
+        "float": 0.7503369631183148,
+        "press": 0.7515023714005948,
+        "wring": 0.7364134206783772
+      },
+      "probabilities": {
+        "dab": 0.25177426086419863,
+        "float": 0.2511662817994629,
+        "press": 0.2516546080038368,
+        "wring": 0.24540484933250165
+      },
+      "best_tool": "dab",
+      "selected_tool": "float",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_4.png"
+    },
+    {
+      "step": 5,
+      "seed": 38465933,
+      "remaining_steps": 6,
+      "history_before": [
+        "dab",
+        "float",
+        "press",
+        "float"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.747442898632288,
+        "float": 0.7366748186957837,
+        "press": 0.7579619108140467,
+        "wring": 0.7333765626859665
+      },
+      "probabilities": {
+        "dab": 0.25146299070297534,
+        "float": 0.24699029010879572,
+        "press": 0.2559104328085728,
+        "wring": 0.24563628637965615
+      },
+      "best_tool": "press",
+      "selected_tool": "wring",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_5.png"
+    },
+    {
+      "step": 6,
+      "seed": 3339360195,
+      "remaining_steps": 5,
+      "history_before": [
+        "dab",
+        "float",
+        "press",
+        "float",
+        "wring"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7591660083830356,
+        "float": 0.7594605763566493,
+        "press": 0.7691521202027798,
+        "wring": 0.7373465891480446
+      },
+      "probabilities": {
+        "dab": 0.2511577460335587,
+        "float": 0.2512810813537884,
+        "press": 0.25537287491652255,
+        "wring": 0.24218829769613023
+      },
+      "best_tool": "press",
+      "selected_tool": "press",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_6.png"
+    },
+    {
+      "step": 7,
+      "seed": 3190552986,
+      "remaining_steps": 4,
+      "history_before": [
+        "dab",
+        "float",
+        "press",
+        "float",
+        "wring",
+        "press"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.760519986897707,
+        "float": 0.7607402515411377,
+        "press": 0.7598723055124283,
+        "wring": 0.7491760637462139
+      },
+      "probabilities": {
+        "dab": 0.251220974286652,
+        "float": 0.251313216380882,
+        "press": 0.25094993535430205,
+        "wring": 0.24651587397816402
+      },
+      "best_tool": "float",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_7.png"
+    },
+    {
+      "step": 8,
+      "seed": 3409039651,
+      "remaining_steps": 3,
+      "history_before": [
+        "dab",
+        "float",
+        "press",
+        "float",
+        "wring",
+        "press",
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7410062053501606,
+        "float": 0.7514693388342857,
+        "press": 0.7611126272380353,
+        "wring": 0.739916820436716
+      },
+      "probabilities": {
+        "dab": 0.2469223589489081,
+        "float": 0.25126609242667836,
+        "press": 0.25533710541297,
+        "wring": 0.24647444321144354
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_8.png"
+    },
+    {
+      "step": 9,
+      "seed": 1619626917,
+      "remaining_steps": 2,
+      "history_before": [
+        "dab",
+        "float",
+        "press",
+        "float",
+        "wring",
+        "press",
+        "dab",
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7309609216451645,
+        "float": 0.748100283741951,
+        "press": 0.7535778075933457,
+        "wring": 0.736856015086174
+      },
+      "probabilities": {
+        "dab": 0.24526242726182568,
+        "float": 0.25236952247081806,
+        "press": 0.2546840045531371,
+        "wring": 0.24768404571421915
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_9.png"
+    },
+    {
+      "step": 10,
+      "seed": 69062511,
+      "remaining_steps": 1,
+      "history_before": [
+        "dab",
+        "float",
+        "press",
+        "float",
+        "wring",
+        "press",
+        "dab",
+        "dab",
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7173743677139282,
+        "float": 0.7341104745864868,
+        "press": 0.7491602897644043,
+        "wring": 0.7235038266181946
+      },
+      "probabilities": {
+        "dab": 0.24432200504774404,
+        "float": 0.25123294074527125,
+        "press": 0.25761432053742833,
+        "wring": 0.24683073366955638
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs/run_7/sketch_10.png"
+    }
+  ]
+}

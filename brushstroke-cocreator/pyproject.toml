@@ -1,0 +1,12 @@
+[project]
+name = "brushstroke-cocreator"
+version = "0.1.0"
+dependencies = [
+  "langchain",
+  "langgraph",
+  "ray",
+  "pydantic",
+  "numpy",
+  "pillow",
+  "opencv-python-headless>=4.13.0.92",
+]

@@ -1,0 +1,303 @@
+{
+  "reference_image": "input/Leban/flick.png",
+  "output_dir": "output/meta_sketchbook_flick_runs",
+  "start_tool": "dab",
+  "tool_sequence": [
+    "dab",
+    "float",
+    "dab",
+    "dab",
+    "wring",
+    "dab",
+    "wring",
+    "wring",
+    "dab",
+    "dab"
+  ],
+  "decisions": [
+    {
+      "step": 1,
+      "seed": 263636372,
+      "remaining_steps": 10,
+      "history_before": [],
+      "correction_signal": "neutral",
+      "preferred_tool": null,
+      "scores": {},
+      "probabilities": {},
+      "best_tool": "dab",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_1.png"
+    },
+    {
+      "step": 2,
+      "seed": 3305754131,
+      "remaining_steps": 9,
+      "history_before": [
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7755300863099098,
+        "float": 0.7830174173724652,
+        "press": 0.796068809479475,
+        "wring": 0.7686445061278344
+      },
+      "probabilities": {
+        "dab": 0.24777187807021583,
+        "float": 0.2508831672038082,
+        "press": 0.25640024527020744,
+        "wring": 0.24494470945576857
+      },
+      "best_tool": "press",
+      "selected_tool": "float",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_2.png"
+    },
+    {
+      "step": 3,
+      "seed": 3882350047,
+      "remaining_steps": 8,
+      "history_before": [
+        "dab",
+        "float"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7836872974348068,
+        "float": 0.771165407152176,
+        "press": 0.7939874559640885,
+        "wring": 0.7681446244728565
+      },
+      "probabilities": {
+        "dab": 0.2518200440480168,
+        "float": 0.24661906627676872,
+        "press": 0.2561803407122856,
+        "wring": 0.24538054896292885
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_3.png"
+    },
+    {
+      "step": 4,
+      "seed": 4182294750,
+      "remaining_steps": 7,
+      "history_before": [
+        "dab",
+        "float",
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7684739132237435,
+        "float": 0.776893592209816,
+        "press": 0.7891550555825234,
+        "wring": 0.7635385743689538
+      },
+      "probabilities": {
+        "dab": 0.24746292416484802,
+        "float": 0.2509600009689441,
+        "press": 0.25614132425575087,
+        "wring": 0.245435750610457
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_4.png"
+    },
+    {
+      "step": 5,
+      "seed": 1885176752,
+      "remaining_steps": 6,
+      "history_before": [
+        "dab",
+        "float",
+        "dab",
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7599932030153275,
+        "float": 0.7753556204152108,
+        "press": 0.787629504352808,
+        "wring": 0.7622149003458023
+      },
+      "probabilities": {
+        "dab": 0.24529150184326406,
+        "float": 0.25165304561479024,
+        "press": 0.25685399457441194,
+        "wring": 0.2462014579675337
+      },
+      "best_tool": "press",
+      "selected_tool": "wring",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_5.png"
+    },
+    {
+      "step": 6,
+      "seed": 3447363303,
+      "remaining_steps": 5,
+      "history_before": [
+        "dab",
+        "float",
+        "dab",
+        "dab",
+        "wring"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7835300417554378,
+        "float": 0.7824202454400063,
+        "press": 0.793771102130413,
+        "wring": 0.760028230906725
+      },
+      "probabilities": {
+        "dab": 0.25144868959085886,
+        "float": 0.2509840247440689,
+        "press": 0.2557773616805394,
+        "wring": 0.24178992398453292
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_6.png"
+    },
+    {
+      "step": 7,
+      "seed": 3084937439,
+      "remaining_steps": 4,
+      "history_before": [
+        "dab",
+        "float",
+        "dab",
+        "dab",
+        "wring",
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.773024858237505,
+        "float": 0.7825910003793239,
+        "press": 0.7936963574588298,
+        "wring": 0.7702297606480122
+      },
+      "probabilities": {
+        "dab": 0.24712857930666485,
+        "float": 0.2511002684885586,
+        "press": 0.25579114301019484,
+        "wring": 0.2459800091945817
+      },
+      "best_tool": "press",
+      "selected_tool": "wring",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_7.png"
+    },
+    {
+      "step": 8,
+      "seed": 2949132031,
+      "remaining_steps": 3,
+      "history_before": [
+        "dab",
+        "float",
+        "dab",
+        "dab",
+        "wring",
+        "dab",
+        "wring"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7896833165299892,
+        "float": 0.7890992708814145,
+        "press": 0.7996168307960033,
+        "wring": 0.7668086884033679
+      },
+      "probabilities": {
+        "dab": 0.251362767336316,
+        "float": 0.2511182074999227,
+        "press": 0.2555589331098698,
+        "wring": 0.24196009205389152
+      },
+      "best_tool": "press",
+      "selected_tool": "wring",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_8.png"
+    },
+    {
+      "step": 9,
+      "seed": 2311458833,
+      "remaining_steps": 2,
+      "history_before": [
+        "dab",
+        "float",
+        "dab",
+        "dab",
+        "wring",
+        "dab",
+        "wring",
+        "wring"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.7934301048517227,
+        "float": 0.7929919570684434,
+        "press": 0.7992496401548386,
+        "wring": 0.7642586586475372
+      },
+      "probabilities": {
+        "dab": 0.25242579025101963,
+        "float": 0.2522415245381511,
+        "press": 0.25488603687009614,
+        "wring": 0.24044664834073304
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_9.png"
+    },
+    {
+      "step": 10,
+      "seed": 2712921571,
+      "remaining_steps": 1,
+      "history_before": [
+        "dab",
+        "float",
+        "dab",
+        "dab",
+        "wring",
+        "dab",
+        "wring",
+        "wring",
+        "dab"
+      ],
+      "correction_signal": "wring_bias",
+      "preferred_tool": "wring",
+      "scores": {
+        "dab": 0.772609188079834,
+        "float": 0.7826038599014282,
+        "press": 0.798547625541687,
+        "wring": 0.7720835790634155
+      },
+      "probabilities": {
+        "dab": 0.24629932439186017,
+        "float": 0.2504364882511467,
+        "press": 0.25718053039678235,
+        "wring": 0.24608365696021073
+      },
+      "best_tool": "press",
+      "selected_tool": "dab",
+      "stochastic_temperature": 0.6,
+      "output_path": "output/meta_sketchbook_flick_runs/sketch_10.png"
+    }
+  ]
+}

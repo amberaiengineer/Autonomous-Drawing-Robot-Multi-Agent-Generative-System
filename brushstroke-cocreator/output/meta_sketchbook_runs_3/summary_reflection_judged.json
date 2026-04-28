@@ -1,0 +1,42 @@
+{
+  "reference_image": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/input/Leban/float.png",
+  "judge": "reflection_agent (run_sketch_reflection + MSE closeness)",
+  "best_run": {
+    "run": 3,
+    "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_3",
+    "final_image": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_3/sketch_10.png",
+    "reflection_correction_signal": "wring_bias",
+    "reflection_mse": 0.225127711892128,
+    "reflection_closeness": 0.774872288107872,
+    "reflection_excerpt": "Reflection:\n- dominant_error=edge_mismatch\n\nCorrection:\n- increase edges"
+  },
+  "all_runs": [
+    {
+      "run": 1,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_1",
+      "final_image": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_1/sketch_10.png",
+      "reflection_correction_signal": "wring_bias",
+      "reflection_mse": 0.24258042871952057,
+      "reflection_closeness": 0.7574195712804794,
+      "reflection_excerpt": "Reflection:\n- dominant_error=edge_mismatch\n\nCorrection:\n- increase edges"
+    },
+    {
+      "run": 2,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_2",
+      "final_image": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_2/sketch_10.png",
+      "reflection_correction_signal": "wring_bias",
+      "reflection_mse": 0.23021654784679413,
+      "reflection_closeness": 0.7697834521532059,
+      "reflection_excerpt": "Reflection:\n- dominant_error=edge_mismatch\n\nCorrection:\n- increase edges"
+    },
+    {
+      "run": 3,
+      "output_dir": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_3",
+      "final_image": "/Users/amberchang/Documents/ART_TECH/brushstroke_actor/brushstroke-cocreator/output/meta_sketchbook_runs_3/run_3/sketch_10.png",
+      "reflection_correction_signal": "wring_bias",
+      "reflection_mse": 0.225127711892128,
+      "reflection_closeness": 0.774872288107872,
+      "reflection_excerpt": "Reflection:\n- dominant_error=edge_mismatch\n\nCorrection:\n- increase edges"
+    }
+  ]
+}
